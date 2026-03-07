@@ -1,13 +1,71 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Mod id="6c5a9b84-7a1f-45a7-ae35-4d6f6f80a6c1" version="1">
   <Properties>
-    <Name>TradeGPT</Name>
-    <Teaser>Auto-fills GPT trade deals.</Teaser>
-    <Description>Auto-fills AI trade deals with GPT for gold.</Description>
+    <Name>LOC_TRADEGPT_TITLE</Name>
+    <Teaser>LOC_TRADEGPT_TEASER</Teaser>
+    <Description>LOC_TRADEGPT_DESCRIPTION</Description>
     <Authors>AlexKlos</Authors>
     <AffectsSavedGames>0</AffectsSavedGames>
     <CompatibleVersions>1.2,2.0</CompatibleVersions>
   </Properties>
+
+  <LocalizedText>
+    <Text id="LOC_TRADEGPT_TITLE">
+      <en_US>TradeGPT</en_US>
+      <de_DE>TradeGPT</de_DE>
+      <es_ES>TradeGPT</es_ES>
+      <fr_FR>TradeGPT</fr_FR>
+      <it_IT>TradeGPT</it_IT>
+      <ja_JP>TradeGPT</ja_JP>
+      <ko_KR>TradeGPT</ko_KR>
+      <pl_PL>TradeGPT</pl_PL>
+      <pt_BR>TradeGPT</pt_BR>
+      <ru_RU>TradeGPT</ru_RU>
+      <zh_Hans_CN>TradeGPT</zh_Hans_CN>
+      <zh_Hant_HK>TradeGPT</zh_Hant_HK>
+    </Text>
+  
+    <Text id="LOC_TRADEGPT_TEASER">
+      <en_US>Auto-fills GPT trade deals.</en_US>
+      <de_DE>Füllt GPT-Handelsangebote automatisch aus.</de_DE>
+      <es_ES>Rellena automáticamente acuerdos comerciales de GPT.</es_ES>
+      <fr_FR>Remplit automatiquement les accords commerciaux en OAT.</fr_FR>
+      <it_IT>Compila automaticamente gli accordi commerciali in GPT.</it_IT>
+      <ja_JP>GPT取引を自動入力します。</ja_JP>
+      <ko_KR>GPT 거래를 자동으로 채웁니다.</ko_KR>
+      <pl_PL>Automatycznie uzupełnia umowy handlowe GPT.</pl_PL>
+      <pt_BR>Preenche automaticamente acordos comerciais de GPT.</pt_BR>
+      <ru_RU>Автоматически заполняет торговые сделки с GPT.</ru_RU>
+      <zh_Hans_CN>自动填写GPT贸易交易。</zh_Hans_CN>
+      <zh_Hant_HK>自動填入GPT貿易交易。</zh_Hant_HK>
+    </Text>
+  
+    <Text id="LOC_TRADEGPT_DESCRIPTION">
+      <en_US>Automatically fills AI trade deals with Gold per Turn (GPT).[NEWLINE][NEWLINE]Open the Make Deal screen with an AI leader and the mod will calculate and fill the Gold - GPT exchange automatically.[NEWLINE][NEWLINE]Press SPACE to reset and rebuild the current deal if needed.[NEWLINE][NEWLINE]The mod does not send the deal automatically — it only fills the trade window.</en_US>
+  
+      <de_DE>Füllt Handelsangebote mit der KI automatisch mit Gold pro Runde (GPT) aus.[NEWLINE][NEWLINE]Öffne den Handel-Bildschirm mit einem KI-Anführer und der Mod berechnet und füllt den Gold-GPT-Tausch automatisch aus.[NEWLINE][NEWLINE]Drücke LEERTASTE, um das aktuelle Angebot bei Bedarf zurückzusetzen und neu aufzubauen.[NEWLINE][NEWLINE]Der Mod sendet das Angebot nicht automatisch — er füllt nur das Handelsfenster aus.</de_DE>
+  
+      <es_ES>Rellena automáticamente los acuerdos comerciales con la IA usando Oro por Turno (GPT).[NEWLINE][NEWLINE]Abre la pantalla de negociación con un líder IA y el mod calculará y rellenará automáticamente el intercambio Oro-GPT.[NEWLINE][NEWLINE]Pulsa ESPACIO para restablecer y reconstruir el acuerdo actual si es necesario.[NEWLINE][NEWLINE]El mod no envía el acuerdo automáticamente; solo rellena la ventana de comercio.</es_ES>
+  
+      <fr_FR>Remplit automatiquement les accords commerciaux avec l’IA en Or par tour (GPT).[NEWLINE][NEWLINE]Ouvrez l’écran de négociation avec un dirigeant IA et le mod calculera et remplira automatiquement l’échange Or-GPT.[NEWLINE][NEWLINE]Appuyez sur ESPACE pour réinitialiser et reconstruire l’accord actuel si nécessaire.[NEWLINE][NEWLINE]Le mod n’envoie pas automatiquement l’accord — il remplit uniquement la fenêtre d’échange.</fr_FR>
+  
+      <it_IT>Compila automaticamente gli accordi commerciali con l'IA usando Oro per Turno (GPT).[NEWLINE][NEWLINE]Apri la schermata di scambio con un leader IA e la mod calcolerà e compilerà automaticamente lo scambio Oro-GPT.[NEWLINE][NEWLINE]Premi SPAZIO per reimpostare e ricostruire l'accordo corrente se necessario.[NEWLINE][NEWLINE]La mod non invia automaticamente l'accordo — compila solo la finestra di scambio.</it_IT>
+  
+      <ja_JP>AIとの取引で、ターンごとのゴールド（GPT）取引を自動入力します。[NEWLINE][NEWLINE]AI指導者との「取引」画面を開くと、Gold-GPT の交換内容を自動で計算して入力します。[NEWLINE][NEWLINE]必要に応じて、SPACEキーで現在の取引をリセットして再構築できます。[NEWLINE][NEWLINE]このMODは取引を自動送信せず、取引ウィンドウを自動入力するだけです。</ja_JP>
+  
+      <ko_KR>AI와의 거래에서 턴당 금(GPT) 거래를 자동으로 채웁니다.[NEWLINE][NEWLINE]AI 지도자와 거래 화면을 열면 모드가 Gold-GPT 교환을 자동으로 계산하고 입력합니다.[NEWLINE][NEWLINE]필요하면 SPACE 키를 눌러 현재 거래를 초기화하고 다시 구성할 수 있습니다.[NEWLINE][NEWLINE]이 모드는 거래를 자동으로 전송하지 않으며, 거래 창만 자동으로 채웁니다.</ko_KR>
+  
+      <pl_PL>Automatycznie uzupełnia umowy handlowe z SI przy użyciu Złota na Turę (GPT).[NEWLINE][NEWLINE]Otwórz ekran handlu z przywódcą SI, a mod automatycznie obliczy i wypełni wymianę Gold-GPT.[NEWLINE][NEWLINE]Naciśnij SPACJĘ, aby w razie potrzeby zresetować i odbudować bieżącą umowę.[NEWLINE][NEWLINE]Mod nie wysyła umowy automatycznie — tylko wypełnia okno handlu.</pl_PL>
+  
+      <pt_BR>Preenche automaticamente acordos comerciais com a IA usando Ouro por Turno (GPT).[NEWLINE][NEWLINE]Abra a tela de negociação com um líder da IA e o mod calculará e preencherá automaticamente a troca Gold-GPT.[NEWLINE][NEWLINE]Pressione ESPAÇO para redefinir e reconstruir o acordo atual, se necessário.[NEWLINE][NEWLINE]O mod não envia o acordo automaticamente — ele apenas preenche a janela de negociação.</pt_BR>
+  
+      <ru_RU>Автоматически заполняет торговые сделки с ИИ с использованием золота за ход (GPT).[NEWLINE][NEWLINE]Откройте окно сделки с лидером ИИ, и мод автоматически рассчитает и заполнит обмен Gold-GPT.[NEWLINE][NEWLINE]Нажмите SPACE, чтобы при необходимости сбросить и заново собрать текущую сделку.[NEWLINE][NEWLINE]Мод не отправляет сделку автоматически — он только заполняет окно торговли.</ru_RU>
+  
+      <zh_Hans_CN>自动填写与AI的每回合金币（GPT）交易。[NEWLINE][NEWLINE]打开与AI领袖的交易界面后，模组会自动计算并填写 Gold-GPT 交换内容。[NEWLINE][NEWLINE]如有需要，按 SPACE 可重置并重新构建当前交易。[NEWLINE][NEWLINE]本模组不会自动发送交易，只会填写交易窗口。</zh_Hans_CN>
+  
+      <zh_Hant_HK>自動填入與AI的每回合金幣（GPT）交易。[NEWLINE][NEWLINE]打開與AI領袖的交易畫面後，模組會自動計算並填入 Gold-GPT 交換內容。[NEWLINE][NEWLINE]如有需要，按 SPACE 可重設並重新建立目前交易。[NEWLINE][NEWLINE]本模組不會自動送出交易，只會填入交易視窗。</zh_Hant_HK>
+    </Text>
+  </LocalizedText>
 
   <ActionCriteria>
     <Criteria id="Expansion1">
